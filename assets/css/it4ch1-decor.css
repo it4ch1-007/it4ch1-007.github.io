@@ -11,29 +11,37 @@
    * Swap a whole palette by replacing only the values in this block.
    */
 
-  /* Active: Obsidian / Graphite / Teal */
-  --it-base: #0d0f12;                 /* 70% obsidian */
-  --it-base-rgb: 13 15 18;
-  --it-surface: #16191e;              /* 20% graphite */
-  --it-surface-2: #121418;            /* 20%, recessed (terminal, code) */
-  --it-surface-3: #1d2026;            /* 20%, raised (headers, kbd, hover) */
-  --it-line: #262a31;                 /* hairlines on the 20% layer */
-  --it-text: #b4b9c2;
-  --it-heading: #eef0f3;
-  --it-muted: #7b818c;
-  --it-accent: #2dd4bf;               /* 10% teal */
-  --it-accent-rgb: 45 212 191;
-  --it-accent-text: #5eead4;          /* lighter, readable as text */
-  --it-accent-deep: #0f766e;          /* dark end of gradients */
-  --it-accent-hover: #5eead4;         /* primary button hover */
-  --it-glitch: #ff5c8a;               /* second colour in the title glitch */
+  /* Active: Midnight indigo / Aubergine / Electric violet */
+  --it-base: #0c0a1a;                 /* 70% midnight indigo */
+  --it-base-rgb: 12 10 26;
+  --it-surface: #16132b;              /* 20% aubergine */
+  --it-surface-2: #110e22;            /* 20%, recessed (terminal, code) */
+  --it-surface-3: #1e1a38;            /* 20%, raised (headers, kbd, hover) */
+  --it-line: #2a2547;                 /* hairlines on the 20% layer */
+  --it-text: #bdb8d4;
+  --it-heading: #f2effb;
+  --it-muted: #827c9e;
+  --it-accent: #a78bfa;               /* 10% electric violet */
+  --it-accent-rgb: 167 139 250;
+  --it-accent-text: #c4b5fd;          /* lighter, readable as text */
+  --it-accent-deep: #6d28d9;          /* dark end of gradients */
+  --it-accent-hover: #c4b5fd;         /* primary button hover */
+  --it-glitch: #f472b6;               /* second colour in the title glitch */
+
+  /* Preset: Obsidian / Graphite / Teal
+  --it-base: #0d0f12;  --it-base-rgb: 13 15 18;
+  --it-surface: #16191e;  --it-surface-2: #121418;  --it-surface-3: #1d2026;
+  --it-line: #262a31;  --it-text: #b4b9c2;  --it-heading: #eef0f3;  --it-muted: #7b818c;
+  --it-accent: #2dd4bf;  --it-accent-rgb: 45 212 191;  --it-accent-text: #5eead4;
+  --it-accent-deep: #0f766e;  --it-accent-hover: #5eead4;  --it-glitch: #ff5c8a;
+  */
 
   /* Preset: Midnight / Slate / Champagne gold
   --it-base: #0b1020;  --it-base-rgb: 11 16 32;
   --it-surface: #141a2c;  --it-surface-2: #10162a;  --it-surface-3: #1a2137;
   --it-line: #232b42;  --it-text: #b8bdcb;  --it-heading: #ece6d8;  --it-muted: #7d8499;
   --it-accent: #c9a86a;  --it-accent-rgb: 201 168 106;  --it-accent-text: #e2c68e;
-  --it-accent-deep: #7d6034;  --it-accent-hover: #d9bb80;  --it-glitch: var(--it-glitch);
+  --it-accent-deep: #7d6034;  --it-accent-hover: #d9bb80;  --it-glitch: #3ad1e6;
   */
 
   --it-accent-glow: rgb(var(--it-accent-rgb) / 0.4);
